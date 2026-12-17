@@ -1,0 +1,12 @@
+{
+  "name": "TalentGate — Setup (run once)",
+  "nodes": [
+    {"id":"tg-setup-1","name":"Run setup","type":"n8n-nodes-base.manualTrigger","typeVersion":1,"position":[0,0],"parameters":{}},
+    {"id":"tg-setup-2","name":"Create candidates spreadsheet","type":"n8n-nodes-base.googleSheets","typeVersion":4.7,"position":[224,0],"parameters":{"resource":"spreadsheet","operation":"create","title":"TalentGate — Candidates","sheetsUi":{"sheetValues":[{"title":"Candidates"}]}}}
+  ],
+  "connections": {
+    "Run setup": {"main": [[{"node": "Create candidates spreadsheet", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"},
+  "pinData": {}
+}
